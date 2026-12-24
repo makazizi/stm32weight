@@ -1,0 +1,33 @@
+# Keil MDK 构建产物
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.htm
+*.lnp
+*.map
+*.dep
+*.lst
+*.bak
+*.iex
+*.sct
+*.plg
+*.tra
+
+# Keil 用户私有设置 (窗口布局、个人路径)
+*.uvguix.*
+*.uvguix
+
+# VS Code / EIDE
+.vscode/
+.eide/
+*.code-workspace
+
+# 编辑器临时文件
+.vs/
+*.swp
+*~
+Thumbs.db
+desktop.ini
